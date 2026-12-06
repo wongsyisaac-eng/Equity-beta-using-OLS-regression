@@ -56,7 +56,6 @@ env/
 .claude/
 
 ### Data ###
-# Coursework data is kept out of the repo; see README for the expected file.
 *.xlsx
 *.xls
 *.csv
